@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perfil de Saúde — Dr. André Morrell, MD</title>
+<meta name="claude:search" content="Questionário pré-operatório elegante para pacientes de cirurgia robótica: identificação, histórico de doenças, medicamentos (incluindo GLP-1 e anticoagulantes), alergias, cirurgias anteriores e hábitos de vida, com revisão, consentimento e envio. Visual minimalista em off-white, areia e grafite, com tipografia serifada. Semelhante a um formulário digital de admissão de clínica privada com tom de concierge.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f4ee,#151413);--card:light-dark(#fffdf9,#1e1d1b);--ink:light-dark(#1c1b19,#eeeae3);--mute:light-dark(#6d675e,#a49e94);--line:light-dark(#e5ddd0,#34312d);--sand:light-dark(#bfa985,#b8a482);--soft:light-dark(#f0e9dd,#26231f);--err:light-dark(#9a3b2e,#e3988a);--serif:'Cormorant Garamond',Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0}
+:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{max-width:640px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.1em;line-height:1.2}
+.brand small{display:block;font:italic 500 15px/1.3 var(--serif);letter-spacing:.02em;color:var(--mute);margin-top:2px}
+.pv{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--mute);flex:none}
+@media(max-width:400px){.pv span{display:none}}
+</style>
+<header><div class="hd"><div class="brand">DR. ANDRÉ MORRELL, MD<small>Brazil's Robotic Surgery Leader</small></div>
+<div class="pv"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><span>Privado e confidencial</span></div></div></header>
+
+<style>
+main{max-width:640px;margin:0 auto;padding:28px 20px 90px}
+.fade{animation:in .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.kick{color:var(--mute);font-size:14px;margin:0 0 12px}
+.welcome{padding-top:4vh}
+.welcome h1{font-size:clamp(42px,10vw,62px)}
+.welcome h1 em{display:block;color:var(--mute)}
+.rule{width:56px;height:1px;background:var(--sand);margin:28px 0}
+.lead{font-size:17px;max-width:34em}
+.lead p{margin:0 0 14px}
+.facts{list-style:none;margin:28px 0 32px;padding:0;border-top:1px solid var(--line)}
+.facts li{display:flex;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts b{font-family:var(--serif);font-size:23px;font-weight:500;flex:none;width:6.2em}
+.facts span{font-size:14.5px;color:var(--mute)}
+@media(max-width:420px){.facts li{display:block}.facts b{display:block;width:auto}}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:500;cursor:pointer;transition:transform .2s;text-align:center}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn[disabled]{opacity:.45;cursor:default;transform:none}
+.priv{display:flex;gap:14px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
+.priv svg{flex:none;margin-top:3px}
+.priv b{color:var(--ink);font-weight:500;display:block;margin-bottom:2px}
+</style>
+
+<style>
+.prog{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute);margin-bottom:10px}
+.bar{height:2px;background:var(--line);border-radius:2px;overflow:hidden;margin-bottom:40px}
+.bar i{display:block;height:100%;background:var(--ink);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.q h2{font-size:clamp(31px,7.5vw,42px);margin-bottom:12px}
+.sub{color:var(--mute);margin:0 0 34px}
+.f{margin-bottom:28px}
+.f.cond{border-left:1px solid var(--sand);padding-left:18px}
+.f.anim{animation:in .45s cubic-bezier(.2,.7,.2,1)}
+.lb{display:block;font-weight:500;margin-bottom:10px}
+.o{font-weight:400;font-size:13px;color:var(--mute)}
+.h{font-size:13.5px;color:var(--mute);margin:-4px 0 12px}
+.in{width:100%;min-height:52px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:16px;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+.in:focus{outline:none;border-color:var(--sand);box-shadow:0 0 0 4px color-mix(in srgb,var(--sand) 22%,transparent)}
+.in::placeholder{color:color-mix(in srgb,var(--mute) 70%,transparent)}
+textarea.in{min-height:96px;resize:vertical;line-height:1.5}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{min-height:48px;padding:0 22px;border:1px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.pill:hover{border-color:var(--sand)}
+.pill[aria-pressed=true],.pill[aria-checked=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip{min-height:44px;padding:0 16px;font-size:15px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 16px;margin-bottom:12px;display:grid;gap:12px}
+.ih{display:flex;justify-content:space-between;align-items:center;font-family:var(--serif);font-size:20px;min-height:32px}
+.sl{display:grid;gap:6px;font-size:13.5px;color:var(--mute)}
+.add{background:none;border:1px dashed var(--sand);border-radius:12px;min-height:50px;width:100%;cursor:pointer;color:var(--ink)}
+.rm{background:none;border:0;color:var(--mute);font:13px Manrope,sans-serif;cursor:pointer;min-height:36px;text-decoration:underline;text-underline-offset:3px}
+.err{color:var(--err);font-size:13.5px;margin:8px 0 0}
+.err:empty{display:none}
+.f.bad .in,.f.bad .pill{border-color:var(--err)}
+.note{background:var(--soft);border-radius:14px;padding:14px 18px;font-size:14.5px;color:var(--ink);margin:0 0 26px}
+.note b{font-weight:600}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.nav .btn{flex:1 1 0;max-width:230px;padding:0 18px}
+.saved{font-size:12.5px;color:var(--mute);text-align:center;margin-top:20px}
+</style>
+
+<style>
+.sec{border-top:1px solid var(--line);padding:22px 0}
+.sh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.sec h3{font-size:25px}
+.link{background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sand);text-underline-offset:5px;cursor:pointer;font-size:14px;min-height:44px}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:10px 18px;font-size:15px}
+dt{color:var(--mute)}dd{margin:0}
+@media(max-width:540px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+.decl{display:flex;gap:14px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;font-size:15px;margin-bottom:12px}
+.decl input{width:22px;height:22px;accent-color:var(--ink);flex:none;margin:1px 0 0}
+.done{text-align:center;padding-top:7vh}
+.done .lead{margin:20px auto 28px}
+.done .acts{justify-content:center}
+.seal{width:88px;height:88px;margin:0 auto 30px;border:1px solid var(--sand);border-radius:50%;display:grid;place-items:center}
+.seal path{stroke-dasharray:40;stroke-dashoffset:40;animation:draw .9s .35s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hp{position:absolute;left:-9999px}
+</style>
+<main id="app"></main>
+
+<script>
+{
+/* ===== CONFIGURAÇÃO =====
+   Cole aqui a chave gerada no Web3Forms (vinculada ao e-mail da secretária).
+   Com o campo vazio, a página funciona em modo de demonstração e nada é enviado. */
+const FORM_KEY='';
+const KEY='morrell-perfil-v3';
+
+const app=document.getElementById('app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const blank=()=>({i:-1,last:-1,ret:0,sent:null,mode:null,a:{medList:[{}],cirList:[{}],glpQual:[],antiQual:[]}});
+
+let canSave=true;
+try{localStorage.setItem('__t','1');localStorage.removeItem('__t')}catch(e){canSave=false}
+let S=blank();
+try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);if(o&&o.a)S=Object.assign(blank(),o)}}catch(e){}
+const savedTxt=()=>canSave?'Respostas salvas automaticamente neste dispositivo':'O salvamento automático não está disponível neste navegador';
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){canSave=false}}
+
+/* tratamento: [forma masculina|forma feminina] */
+const t=s=>String(s).replace(/\[([^|\]]*)\|([^\]]*)\]/g,(m,ma,fe)=>S.a.trat==='sr'?ma:S.a.trat==='sra'?fe:ma.replace(/^(o|O) senhor$/,'$1(a) senhor(a)').replace(/^(o|O)$/,'$1(a)'));
+
+const YN=[['sim','Sim'],['nao','Não']];
+const YNS=[['sim','Sim'],['nao','Não'],['ns','Não tenho certeza']];
+const yes=k=>a=>a[k]==='sim';
+const yesOr=k=>a=>a[k]==='sim'||a[k]==='ns';
+const STEPS=['Identificação','Medicamentos','Alergias','Histórico de saúde','Organização da cirurgia','Revisão e confirmação'];
+const SC=[
+{s:1,t:'Para começarmos',d:'Estas informações nos permitem confirmar seu perfil com segurança.',f:[
+ {k:'trat',t:'yn',req:1,l:'Como prefere ser tratado?',o:[['sra','Senhora'],['sr','Senhor']]},
+ {k:'nome',t:'text',l:'Nome completo',req:1,ac:'name'},
+ {k:'nasc',t:'date',l:'Data de nascimento',req:1,ac:'bday'}]},
+{s:1,t:'Qual o telefone de preferência para falarmos com [o senhor|a senhora]?',d:'Utilizaremos este número apenas para assuntos relacionados ao seu atendimento.',f:[
+ {k:'tel',t:'tel',l:'Telefone com DDD',req:1,ph:'(11) 90000-0000',ac:'tel'}]},
+{s:2,t:'[O senhor|A senhora] utiliza medicamentos regularmente?',d:'Inclua também vitaminas, suplementos e fitoterápicos.',f:[
+ {k:'meds',t:'yn',req:1,hideL:1},
+ {k:'medList',t:'list',l:'Medicamentos em uso',h:'Se preferir, informe como consta na embalagem. Caso não saiba a dose, deixe em branco: nossa equipe confirmará com [o senhor|a senhora].',show:yes('meds'),req:1,add:'Adicionar outro medicamento',it:[['n','Nome do medicamento','Ex.: Losartana'],['d','Dose','Ex.: 50 mg','Dose: '],['fq','Frequência','Ex.: 1 vez ao dia']]}]},
+{s:2,t:'Reposição hormonal ou uso de hormônios',f:[
+ {k:'horm',t:'yn',req:1,l:'[O senhor|A senhora] faz uso de alguma reposição hormonal ou hormônio?',h:'Inclui anticoncepcionais, implantes, DIU hormonal, estradiol, progesterona, testosterona, gestrinona, hormônio da tireoide ou similares.'},
+ {k:'hormDet',t:'area',l:'Qual hormônio e como utiliza?',ph:'Ex.: implante de gestrinona, trocado a cada 6 meses',h:'Informe a forma de uso (comprimido, gel, injeção, implante) e a frequência.',show:yes('horm'),req:1}]},
+{s:2,t:'Medicamentos para controle de peso ou diabetes',d:'Medicamentos da classe GLP-1, aplicados geralmente por caneta semanal ou diária.',f:[
+ {k:'glp',t:'yn',req:1,l:'[O senhor|A senhora] utiliza, ou utilizou nos últimos 30 dias, algum destes medicamentos?',h:'Mounjaro (tirzepatida), Ozempic ou Wegovy (semaglutida), Saxenda ou Victoza (liraglutida), Trulicity (dulaglutida), Rybelsus (semaglutida oral) ou similares.',o:YNS},
+ {k:'glpQual',t:'chips',l:'Qual medicamento?',show:yesOr('glp'),req:1,o:['Mounjaro','Ozempic','Wegovy','Saxenda','Victoza','Trulicity','Rybelsus','Outro']},
+ {k:'glpDose',t:'text',l:'Dose atual',ph:'Ex.: 5 mg por semana',show:yesOr('glp'),opt:1},
+ {k:'glpUlt',t:'date',l:'Data da última aplicação',show:yesOr('glp'),opt:1},
+ {k:'glpNote',t:'note',show:yesOr('glp'),txt:'<b>Importante:</b> estes medicamentos precisam ser suspensos com antecedência à cirurgia. Nossa equipe orientará [o senhor|a senhora] sobre o momento adequado. Pedimos que não interrompa nenhum medicamento por conta própria.'}]},
+{s:2,t:'Medicamentos que afetam a coagulação',d:'Antiagregantes e anticoagulantes exigem um ajuste cuidadoso antes do procedimento.',f:[
+ {k:'anti',t:'yn',req:1,l:'[O senhor|A senhora] utiliza algum destes medicamentos?',h:'AAS ou Aspirina, clopidogrel (Plavix), ticagrelor (Brilinta), rivaroxabana (Xarelto), apixabana (Eliquis), dabigatrana (Pradaxa), edoxabana (Lixiana), varfarina (Marevan), enoxaparina (Clexane) ou similares.',o:YNS},
+ {k:'antiQual',t:'chips',l:'Qual medicamento?',show:yesOr('anti'),req:1,o:['AAS / Aspirina','Clopidogrel','Ticagrelor','Rivaroxabana','Apixabana','Dabigatrana','Edoxabana','Varfarina','Enoxaparina','Outro']},
+ {k:'antiDet',t:'text',l:'Dose e frequência',ph:'Ex.: AAS 100 mg, 1 vez ao dia',show:yesOr('anti'),opt:1},
+ {k:'antiNote',t:'note',show:yesOr('anti'),txt:'<b>Importante:</b> o ajuste destes medicamentos será orientado individualmente por nossa equipe. Pedimos que não os suspenda por conta própria.'}]},
+{s:3,t:'Alergias e sensibilidades',d:'Informações essenciais para a segurança do seu procedimento.',f:[
+ {k:'latex',t:'yn',req:1,l:'[O senhor|A senhora] possui alergia a látex?',h:'Por exemplo: reação a luvas, balões ou preservativos de borracha.',o:YNS},
+ {k:'alMed',t:'yn',req:1,l:'Possui alergia a algum medicamento?'},
+ {k:'alMedDet',t:'text',l:'A quais medicamentos?',show:yes('alMed'),req:1},
+ {k:'alOut',t:'yn',req:1,l:'Possui alergia a outras substâncias?',h:'Por exemplo: esparadrapo, iodo, metais ou alimentos.'},
+ {k:'alOutDet',t:'text',l:'A quais substâncias?',show:yes('alOut'),req:1}]},
+{s:4,t:'[O senhor|A senhora] já realizou alguma cirurgia?',d:'Inclua procedimentos de qualquer porte, inclusive com sedação.',f:[
+ {k:'cir',t:'yn',req:1,hideL:1},
+ {k:'cirList',t:'list',l:'Cirurgias realizadas',show:yes('cir'),req:1,add:'Adicionar outra cirurgia',it:[['q','Qual cirurgia?','Ex.: Retirada da vesícula'],['w','Ano aproximado','Ex.: 2019']]},
+ {k:'saude',t:'area',l:'Há alguma condição de saúde que nossa equipe deva conhecer?',h:'Caso não haja, basta seguir para a próxima etapa.',opt:1}]},
+{s:5,t:'Organização da sua cirurgia',d:'Alguns detalhes para que tudo seja preparado com antecedência.',f:[
+ {k:'intern',t:'yn',req:1,l:'Quando [o senhor|a senhora] prefere ser [internado|internada]?',h:'É possível internar na noite anterior e descansar no hospital, evitando o deslocamento nas primeiras horas da manhã.',o:[['noite','Na noite anterior'],['manha','Na manhã da cirurgia'],['conversar','Prefiro conversar com a equipe']]},
+ {k:'exNote',t:'note',txt:'<b>Exames pré-operatórios:</b> pedimos que realize os exames solicitados por nossa equipe e nos envie todos eles assim que estiverem disponíveis.'},
+ {k:'exames',t:'yn',req:1,l:'Confirmação',hideL:1,o:[['ciente','Estou ciente e enviarei os exames']]}]}
+];
+const REV=SC.length,DONE=SC.length+1;
+const visible=sc=>sc.f.filter(f=>!f.show||f.show(S.a));
+
+/* ---------- campos ---------- */
+function fieldHTML(f,anim){
+ if(f.t==='note')return `<div class="f${anim?' anim':''}" id="w-${f.k}"><p class="note">${t(f.txt)}</p></div>`;
+ const v=S.a[f.k];
+ const lab=f.hideL?'':`<span class="lb" id="l-${f.k}">${t(f.l)}${f.opt?' <span class="o">· opcional</span>':''}</span>`;
+ const h=f.h?`<p class="h">${t(f.h)}</p>`:'';
+ let c='';
+ if(['text','tel','date'].includes(f.t))c=`<input class="in" aria-labelledby="l-${f.k}" data-k="${f.k}" type="${f.t}" value="${esc(v)}"${f.ph?` placeholder="${esc(f.ph)}"`:''}${f.ac?` autocomplete="${f.ac}"`:''}${f.t==='tel'?' inputmode="tel"':''}${f.t==='date'?` max="${today()}"`:''}>`;
+ else if(f.t==='area')c=`<textarea class="in" aria-labelledby="l-${f.k}" data-k="${f.k}">${esc(v)}</textarea>`;
+ else if(f.t==='yn')c=`<div class="pills" role="radiogroup"${f.hideL?' aria-label="Resposta"':` aria-labelledby="l-${f.k}"`}>${(f.o||YN).map(([x,tx])=>`<button type="button" class="pill" role="radio" aria-checked="${v===x}" data-set="${f.k}" data-v="${x}">${tx}</button>`).join('')}</div>`;
+ else if(f.t==='chips')c=`<div class="pills">${f.o.map(x=>{const on=(v||[]).includes(x);return `<button type="button" class="pill chip" aria-pressed="${on}" data-tog="${f.k}" data-v="${esc(x)}">${on?'✓ ':''}${x}</button>`}).join('')}</div>`;
+ else if(f.t==='list'){const L=v&&v.length?v:[{}];c=L.map((it,j)=>`<div class="item"><div class="ih"><span>${j+1}</span>${L.length>1?`<button type="button" class="rm" data-rm="${f.k}" data-j="${j}">Remover</button>`:''}</div>${f.it.map(([ik,il,ip])=>`<label class="sl">${il}<input class="in" data-k="${f.k}.${j}.${ik}" value="${esc(it[ik])}" placeholder="${esc(ip)}"></label>`).join('')}</div>`).join('')+`<button type="button" class="add" data-add="${f.k}">+ ${f.add}</button>`}
+ return `<div class="f${f.show?' cond':''}${anim?' anim':''}" id="w-${f.k}">${lab}${h}${c}<p class="err" id="e-${f.k}" role="alert"></p></div>`;
+}
+let vis=new Set();
+function fieldsHTML(sc,first){const V=visible(sc);if(first)vis=new Set(V.map(f=>f.k));const h=V.map(f=>fieldHTML(f,!vis.has(f.k))).join('');vis=new Set(V.map(f=>f.k));return h}
+function refresh(){const sc=SC[S.i],fs=document.getElementById('fs');if(fs)fs.innerHTML=fieldsHTML(sc,false);const h2=document.getElementById('qt');if(h2)h2.textContent=t(sc.t)}
+
+let lastFrac=0;
+const progHTML=(step,frac)=>`<div class="prog"><span>Etapa ${step} de ${STEPS.length}</span><span>${STEPS[step-1]}</span></div><div class="bar"><i id="pb" style="width:${lastFrac*100}%" data-to="${frac}"></i></div>`;
+function swap(html){app.className='';void app.offsetWidth;app.className='fade';app.innerHTML=html;scrollTo(0,0);const pb=document.getElementById('pb');if(pb)requestAnimationFrame(()=>requestAnimationFrame(()=>{lastFrac=+pb.dataset.to;pb.style.width=lastFrac*100+'%'}))}
+
+function validate(sc){
+ let first=null;
+ for(const f of visible(sc)){
+  if(f.t==='note')continue;
+  const v=S.a[f.k];let m='';
+  if(f.t==='list'){if(f.req&&!(v||[]).some(it=>String(it[f.it[0][0]]||'').trim()))m='Pedimos que informe ao menos um item.'}
+  else if(f.t==='chips'){if(f.req&&!(v||[]).length)m='Pedimos que selecione ao menos uma opção.'}
+  else if(f.req&&!String(v??'').trim())m=f.t==='yn'?'Pedimos que selecione uma opção.':'Pedimos que preencha este campo.';
+  if(!m&&v&&typeof v==='string'){
+   if(f.t==='tel'&&v.replace(/\D/g,'').length<10)m='Pedimos que informe o telefone com DDD.';
+   if(f.t==='date'&&(v>today()||v<'1900-01-01'))m='Pedimos que confira a data informada.';
+  }
+  const e=document.getElementById('e-'+f.k),w=document.getElementById('w-'+f.k);
+  if(e)e.textContent=m;if(w)w.classList.toggle('bad',!!m);
+  if(m&&!first)first=w;
+ }
+ if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+ return !first;
+}
+
+/* ---------- resumo (revisão e e-mail) ---------- */
+function rawVal(f,v){
+ if(f.t==='yn')return ((f.o||YN).find(o=>o[0]===v)||[,''])[1];
+ if(f.t==='chips')return (v||[]).join(', ');
+ if(f.t==='list')return (v||[]).filter(it=>String(it[f.it[0][0]]||'').trim()).map(it=>f.it.map(([ik,,,pre])=>it[ik]?(pre||'')+it[ik]:'').filter(Boolean).join(' · '));
+ if(f.t==='date'&&v){const[y,m,d]=v.split('-');return `${d}/${m}/${y}`}
+ return v||'';
+}
+function summary(){
+ const out=[];
+ SC.forEach((sc,idx)=>{
+  let sec=out.find(x=>x.s===sc.s);if(!sec){sec={s:sc.s,title:STEPS[sc.s-1],first:idx,rows:[]};out.push(sec)}
+  visible(sc).forEach(f=>{if(f.t==='note')return;const r=rawVal(f,S.a[f.k]);if(r&&r.length)sec.rows.push([t(f.hideL?sc.t:f.l),r])});
+ });
+ return out;
+}
+const ddHTML=r=>Array.isArray(r)?r.map(esc).join('<br>'):esc(r).replace(/\n/g,'<br>');
+const dlHTML=rows=>`<dl>${rows.map(([l,v])=>`<dt>${esc(l)}</dt><dd>${ddHTML(v)}</dd>`).join('')}</dl>`;
+function emailText(){
+ const L=['PERFIL DE SAÚDE PRÉ-OPERATÓRIO — Dr. André Morrell, MD','Enviado em '+new Date().toLocaleString('pt-BR'),''];
+ const al=[];if(S.a.glp==='sim'||S.a.glp==='ns')al.push('GLP-1: '+((S.a.glpQual||[]).join(', ')||'não especificado'));if(S.a.anti==='sim'||S.a.anti==='ns')al.push('Antiagregante/anticoagulante: '+((S.a.antiQual||[]).join(', ')||'não especificado'));if(S.a.latex==='sim'||S.a.latex==='ns')al.push('Látex: '+(S.a.latex==='sim'?'alergia informada':'não tem certeza'));if(S.a.horm==='sim')al.push('Hormônio: '+(S.a.hormDet||''));if(S.a.intern==='noite')al.push('Prefere internar na noite anterior');
+ if(al.length){L.push('>> ATENÇÃO PARA A EQUIPE');al.forEach(x=>L.push('   - '+x));L.push('')}
+ summary().forEach(s=>{L.push('== '+s.title.toUpperCase()+' ==');s.rows.forEach(([l,v])=>{if(Array.isArray(v)){L.push(l+':');v.forEach(x=>L.push('   - '+x))}else L.push(l+': '+v)});L.push('')});
+ L.push('Consentimento para uso das informações: '+(S.a.cons?'sim':'não'));
+ L.push('Declaração de veracidade: '+(S.a.decl?'confirmada':'não confirmada'));
+ return L.join('\n');
+}
+
+/* ---------- telas ---------- */
+function renderW(){
+ const draft=S.last>=0&&!S.sent;
+ swap(`<section class="welcome">
+ <p class="kick">Perfil de Saúde</p>
+ <h1>Preparação<em>Pré-Operatória</em></h1>
+  <div class="rule"></div>
+ <div class="lead"><p>Nossa equipe preparou este espaço com atenção, para conhecer com antecedência algumas informações sobre sua saúde e organizar cada detalhe dos cuidados relacionados à sua cirurgia.</p><p>O preenchimento pode ser feito com tranquilidade, no momento mais conveniente, e não precisa ser concluído de uma só vez.</p></div>
+ <ul class="facts">
+  <li><b>4 minutos</b><span>Tempo estimado de preenchimento</span></li>
+  <li><b>No seu tempo</b><span>${canSave?'É possível pausar e retomar depois, neste mesmo dispositivo':'Sem pressa, no momento mais conveniente'}</span></li>
+ </ul>
+ <div class="acts">${draft?`<button class="btn" data-act="resume">Continuar de onde parei</button><button class="btn ghost" data-act="restart">Recomeçar</button>`:`<button class="btn" data-act="start">Iniciar meu perfil de saúde</button>`}</div>
+ <div class="priv"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><div><b>Privacidade e sigilo</b>As informações são tratadas com absoluta discrição e destinam-se exclusivamente à equipe do Dr. André Morrell.${FORM_KEY?'':'<br><br>Versão de demonstração: pedimos que utilize apenas dados fictícios. Nesta versão, nenhuma resposta é enviada.'}</div></div>
+ </section>`);
+}
+function renderQ(){
+ const sc=SC[S.i],nx=SC[S.i+1];
+ const lbl=S.ret?(nx&&nx.s===sc.s?'Próximo':'Voltar à revisão'):'Próximo';
+ swap(`${progHTML(sc.s,(S.i+1)/(SC.length+1))}<section class="q"><h2 id="qt">${t(sc.t)}</h2>${sc.d?`<p class="sub">${t(sc.d)}</p>`:'<div style="height:22px"></div>'}
+ <form id="fm" novalidate><div id="fs">${fieldsHTML(sc,true)}</div>
+ <div class="nav"><button type="button" class="btn ghost" data-act="back">← Anterior</button><button type="submit" class="btn">${lbl} →</button></div></form>
+ <p class="saved">${savedTxt()}</p></section>`);
+}
+let sending=false,sendErr='';
+function renderR(){
+ swap(`${progHTML(STEPS.length,1)}<section class="q"><h2>Revisão das informações</h2><p class="sub">${t('Pedimos que [o senhor|a senhora] confira se está tudo correto. Qualquer etapa pode ser editada antes do envio.')}</p>
+ ${summary().map(s=>`<div class="sec"><div class="sh"><h3>${s.title}</h3><button class="link" data-edit="${s.first}">Editar</button></div>${dlHTML(s.rows)}</div>`).join('')}
+ <div class="sec">
+ <div class="f" id="w-cons"><label class="decl"><input type="checkbox" data-chk="cons"${S.a.cons?' checked':''}><span>Autorizo que estas informações sejam utilizadas pela equipe do Dr. André Morrell exclusivamente para a organização do meu atendimento.</span></label><p class="err" id="e-cons" role="alert"></p></div>
+ <div class="f" id="w-decl"><label class="decl"><input type="checkbox" data-chk="decl"${S.a.decl?' checked':''}><span>Declaro que as informações fornecidas são verdadeiras e completas, conforme o meu conhecimento.</span></label><p class="err" id="e-decl" role="alert"></p></div>
+ <input class="hp" type="checkbox" id="botcheck" tabindex="-1" aria-hidden="true">
+ </div>
+ ${sendErr?`<p class="note" role="alert">${esc(sendErr)}</p>`:''}
+ <div class="nav"><button class="btn ghost" data-act="back">← Anterior</button><button class="btn" data-act="send"${sending?' disabled':''}>${sending?'Enviando…':'Enviar meu perfil de saúde'}</button></div>
+ </section>`);
+}
+function renderD(){
+ const fn=(S.a.nome||'').trim().split(/\s+/)[0];
+ const nm=fn?(S.a.trat==='sr'?'Sr. ':S.a.trat==='sra'?'Sra. ':'')+esc(fn):'';
+ const real=S.mode==='sent';
+ swap(`<section class="done"><div class="seal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+ <h1 style="font-size:clamp(36px,8vw,52px)">Agradecemos${nm?', '+nm:''}.</h1>
+ <p class="lead">${real?'O perfil de saúde foi recebido por nossa equipe. Analisaremos cada informação com atenção e entraremos em contato caso algum detalhe precise ser confirmado.':'O perfil de saúde está concluído. Na versão final, nossa equipe o receberá neste momento e entrará em contato caso algum detalhe precise ser confirmado.'}</p>
+ <p class="lead" style="margin-top:-8px">Permanecemos à disposição para quaisquer necessidades.</p>
+ ${real?'':'<p class="note">Versão de demonstração: nenhuma informação foi enviada. As respostas permanecem apenas neste navegador.</p>'}
+ <div class="acts"><button class="btn ghost" data-act="wipe">${real?'Concluir e limpar este dispositivo':'Apagar e recomeçar'}</button></div></section>`);
+}
+function render(){if(S.i<0)return renderW();if(S.i<REV)return renderQ();if(S.i===REV)return renderR();return renderD()}
+function go(i){S.i=i;if(i<=REV)S.last=Math.max(S.last,i);save();render()}
+
+async function send(){
+ let bad=null;
+ for(const k of ['cons','decl']){const ok=!!S.a[k];document.getElementById('e-'+k).textContent=ok?'':'Para enviar, pedimos que confirme este item.';if(!ok&&!bad)bad=document.getElementById('w-'+k)}
+ if(bad){bad.scrollIntoView({behavior:'smooth',block:'center'});return}
+ if(document.getElementById('botcheck').checked)return;
+ if(!FORM_KEY){S.sent=new Date().toISOString();S.mode='demo';go(DONE);return}
+ sending=true;sendErr='';renderR();
+ try{
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:FORM_KEY,subject:'Perfil de saúde — '+(S.a.nome||'Paciente'),from_name:'Perfil de Saúde · Dr. André Morrell',message:emailText()})});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok||j.success===false)throw new Error();
+  sending=false;S.sent=new Date().toISOString();S.mode='sent';go(DONE);
+ }catch(e){sending=false;sendErr='Não foi possível concluir o envio neste momento. As respostas continuam salvas: pedimos que verifique a conexão e tente novamente.';renderR()}
+}
+
+const fmtTel=v=>{const d=v.replace(/\D/g,'').slice(0,11);if(d.length<3)return d;if(d.length<7)return `(${d.slice(0,2)}) ${d.slice(2)}`;const c=d.length===11?7:6;return `(${d.slice(0,2)}) ${d.slice(2,c)}-${d.slice(c)}`};
+function setPath(o,p,v){const ks=p.split('.');let c=o;for(let i=0;i<ks.length-1;i++){if(c[ks[i]]==null)c[ks[i]]=/^\d+$/.test(ks[i+1])?[]:{};c=c[ks[i]]}c[ks[ks.length-1]]=v}
+
+app.addEventListener('input',e=>{
+ const el=e.target,k=el.dataset.k;if(!k)return;
+ let v=el.value;if(el.type==='tel'){v=fmtTel(v);el.value=v}
+ setPath(S.a,k,v);
+ const top=k.split('.')[0],er=document.getElementById('e-'+top);if(er&&er.textContent){er.textContent='';document.getElementById('w-'+top).classList.remove('bad')}
+ save();
+});
+app.addEventListener('change',e=>{const k=e.target.dataset.chk;if(k){S.a[k]=e.target.checked;if(S.a[k])document.getElementById('e-'+k).textContent='';save()}});
+app.addEventListener('submit',e=>{e.preventDefault();if(!validate(SC[S.i]))return;const nx=SC[S.i+1];if(S.ret&&!(nx&&nx.s===SC[S.i].s)){S.ret=0;go(REV)}else go(S.i+1)});
+let wipe=0;
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.set){S.a[d.set]=d.v;refresh();save();return}
+ if(d.tog){const arr=S.a[d.tog]=S.a[d.tog]||[];const i=arr.indexOf(d.v);i<0?arr.push(d.v):arr.splice(i,1);refresh();save();return}
+ if(d.add){(S.a[d.add]=S.a[d.add]||[{}]).push({});refresh();save();const ins=document.querySelectorAll(`[data-k^="${d.add}.${S.a[d.add].length-1}."]`);if(ins[0])ins[0].focus();return}
+ if(d.rm){S.a[d.rm].splice(+d.j,1);refresh();save();return}
+ if(d.edit){S.ret=1;go(+d.edit);return}
+ const act=d.act;
+ if(act==='start'){S=blank();lastFrac=0;go(0)}
+ else if(act==='resume')go(Math.min(S.last,REV));
+ else if(act==='restart'){S=blank();lastFrac=0;go(0)}
+ else if(act==='back'){S.ret=0;go(S.i-1)}
+ else if(act==='send')send();
+ else if(act==='wipe'){if(!wipe){wipe=1;b.textContent='Toque novamente para confirmar';setTimeout(()=>{wipe=0},4000);return}wipe=0;S=blank();lastFrac=0;try{localStorage.removeItem(KEY)}catch(x){}render()}
+});
+render();
+}
+</script>
+</body>
+</html>
